@@ -1,0 +1,1 @@
+# Visi-Komputer-GLMC-KNN-Decision-Tree-dan-Naive-Bayes-
